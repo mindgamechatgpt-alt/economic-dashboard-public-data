@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "econ-public-data-0.1",
+  "dataAsOf": "2026-12-07",
+  "generatedAt": "2026-12-08T00:44:20Z",
+  "statusCode": "saved",
+  "consecutiveHoldDays": 0,
+  "briefing": [
+    {
+      "title": "미국 11월 고용 정체 및 이전 두 달 하향 수정",
+      "published": "2026-12-04",
+      "retrieved": "2026-12-07",
+      "body": "미국 노동통계국 12월 4일 발표(한국시간 22:30). 계절조정 비농업 고용 전월 대비 -6000명, 9월 +3000명 및 10월 +144000명으로 수정(합계 78000명 하향). 실업률 4.0%, 경제활동참가율 61.8%. 제조업 고용 +13000명, 반도체·전자부품 제조 +3000명. 11월 고용은 잠정치.",
+      "interpretation": "고용 증가세 둔화는 미국 소비 및 한국 수출의 하방 위험이나 제조업 고용 증가와 낮은 실업률을 고려하면 경기침체 단정은 곤란. 실제 미국 정책금리 인상이 아니므로 직접 연계하지 않음. 모형 미실행.",
+      "sources": [
+        {
+          "title": "미국 노동통계국 2026년 11월 고용동향",
+          "url": "https://www.bls.gov/news.release/empsit.htm"
+        }
+      ]
+    }
+  ],
+  "fred": {
+    "DFF": {
+      "displayValue": "3.89%",
+      "observationDate": "2026-12-03"
+    },
+    "CPIAUCSL": {
+      "displayValue": "+0.4%",
+      "observationDate": "2026-10"
+    }
+  }
+}
