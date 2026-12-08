@@ -1,11 +1,32 @@
 {
   "schemaVersion": "econ-public-data-0.2",
   "dataAsOf": "2026-12-07",
-  "generatedAt": "2026-12-08T04:13:02Z",
+  "generatedAt": "2026-12-08T04:22:09Z",
   "statusCode": "saved",
   "lastAttemptDate": "2026-12-07",
   "consecutiveHoldDays": 0,
   "briefing": [
+    {
+      "id": "20261208-kr-bok-oct-current-account",
+      "title": "한국 10월 경상수지 503.6억달러 흑자",
+      "fact": "한국은행이 2026년 12월 8일 발표한 2026년 10월 국제수지(잠정)에 따르면 10월 경상수지는 503.6억달러 흑자다. 월간 잠정 통계이며, 세부 항목과 향후 수정 가능성은 원문 기준으로 확인한다.",
+      "published": "2026-12-08",
+      "retrieved": "2026-12-08",
+      "occurred": "2026-10-31",
+      "stage": "observed",
+      "sourceStatus": "checked",
+      "shock": null,
+      "direction": null,
+      "scopeConfirmed": false,
+      "sources": [
+        {
+          "title": "한국은행 2026년 10월 국제수지(잠정)",
+          "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?depth=201264&menuNo=201264&nttId=11067545&oldMenuNo=201150&programType=newsData&relate=Y"
+        }
+      ],
+      "inputs": {},
+      "interpretation": "10월 경상수지 흑자 규모는 대외수지와 수출 여건을 판단하는 새로운 공식 근거다. 구성 항목별 지속성과 국내 실질소득 파급은 추가 자료 확인 전까지 단정하지 않는다. 이번 저장에서는 모형 판정을 실행하지 않았다."
+    },
     {
       "id": "20261204-us-employment-nov",
       "title": "미국 11월 고용 정체 및 이전 두 달 하향 수정",
