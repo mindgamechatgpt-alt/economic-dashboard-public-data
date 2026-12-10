@@ -1,39 +1,18 @@
 {
   "schemaVersion": "econ-public-data-0.2",
   "dataAsOf": "2026-12-10",
-  "generatedAt": "2026-12-10T08:11:59Z",
+  "generatedAt": "2026-12-10T22:59:28Z",
   "statusCode": "saved",
   "lastAttemptDate": "2026-12-10",
   "consecutiveHoldDays": 0,
   "briefing": [
     {
-      "id": "20261210-us-fomc",
-      "title": "미 연준 정책금리 0.25%p 인상 결정",
-      "fact": "미 연준은 12월 9일 14시 EST(한국시간 10일 04시) 목표범위를 3.75~4.00%에서 4.00~4.25%로 인상하기로 만장일치 결정했다. 시행일은 미국 현지 12월 10일이다.",
+      "id": "20261210-us-cpi",
+      "title": "미국 11월 소비자물가 전월 대비 0.1% 하락",
+      "fact": "BLS: 전체 CPI 전월 대비 -0.1%(10월 +0.4%), 전년 동월 대비 +3.7%. 근원 CPI 전월 대비 +0.2%, 전년 동월 대비 +2.9%. 에너지 전월 대비 -4.6%, 휘발유 -8.6%, 식품 +0.5%. 전월비는 계절조정.",
       "published": "2026-12-10",
-      "retrieved": "2026-12-10",
-      "occurred": "2026-12-10",
-      "stage": "announced",
-      "sourceStatus": "checked",
-      "shock": "usrate",
-      "direction": "increase",
-      "scopeConfirmed": false,
-      "sources": [
-        {
-          "title": "Federal Reserve FOMC statement",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-        }
-      ],
-      "inputs": {},
-      "interpretation": "국내 금리 고정 조건과 실제 시행 확인 전 모형 판정 유보. 국내 금융비용 및 환율 부담 가능성."
-    },
-    {
-      "id": "20261209-kr-gdp-q3",
-      "title": "한국 3분기 실질 GDP 1.1% 증가, 민간소비 0.2% 감소",
-      "fact": "한국은행 12월 9일 잠정치: 전기 대비 실질 GDP +1.1%, GNI +3.8%, 민간소비 -0.2%, 설비투자 +4.6%, 수출 +2.9%, 수입 +3.2%. 전년동기 대비 GDP +3.5%, GNI +18.7%.",
-      "published": "2026-12-09",
-      "retrieved": "2026-12-10",
-      "occurred": "2026-09-30",
+      "retrieved": "2026-12-11",
+      "occurred": "2026-11-30",
       "stage": "observed",
       "sourceStatus": "checked",
       "shock": null,
@@ -41,22 +20,51 @@
       "scopeConfirmed": false,
       "sources": [
         {
-          "title": "한국은행 2026년 3분기 국민소득 잠정",
-          "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=200690&nttId=11067596"
+          "title": "BLS 11월 CPI",
+          "url": "https://www.bls.gov/news.release/cpi.htm"
+        },
+        {
+          "title": "서울경제 시장 예상 보도",
+          "url": "https://en.sedaily.com/world/2026/12/10/us-november-consumer-prices-rise-37-percent-matching"
         }
       ],
       "inputs": {},
-      "interpretation": "투자와 수출 증가에도 민간소비 감소. GNI는 가계소득과 동일하지 않음. 모형 미실행."
+      "interpretation": "단기 물가압력 일부 완화이나 추가 긴축 종료를 확정할 근거 부족. 모형 미실행."
+    },
+    {
+      "id": "20261210-kr-bank-loans",
+      "title": "11월 은행 가계대출 4.7조원, 기업대출 11.2조원 증가",
+      "fact": "한국은행 12월 10일 금융시장 동향 속보치: 은행 가계대출 월간 증가액 10월 5.0조원에서 11월 4.7조원, 기업대출 10.2조원에서 11.2조원.",
+      "published": "2026-12-10",
+      "retrieved": "2026-12-11",
+      "occurred": "2026-11-30",
+      "stage": "observed",
+      "sourceStatus": "checked",
+      "shock": null,
+      "direction": null,
+      "scopeConfirmed": false,
+      "sources": [
+        {
+          "title": "한국은행 11월 금융시장 동향",
+          "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?depth=201265&menuNo=201265&nttId=11067639&programType=newsData&relate=Y"
+        },
+        {
+          "title": "KDI 경제정책자료",
+          "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=291113&pg=&pp=&topic=O"
+        }
+      ],
+      "inputs": {},
+      "interpretation": "부채 증가 지속은 금융비용 민감도를 높일 수 있으나 대출 증가가 실제 투자 또는 신용공급 완화를 입증하지 않음. 모형 미실행."
     }
   ],
   "fred": {
     "DFF": {
       "displayValue": "3.89%",
-      "observationDate": "2026-12-07"
+      "observationDate": "2026-12-08"
     },
     "CPIAUCSL": {
-      "displayValue": "+0.4%",
-      "observationDate": "2026-10"
+      "displayValue": "-0.1%",
+      "observationDate": "2026-11"
     }
   }
 }
