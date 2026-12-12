@@ -1,10 +1,10 @@
 {
   "schemaVersion": "econ-public-data-0.2",
   "dataAsOf": "2026-12-11",
-  "generatedAt": "2026-12-12T00:53:45Z",
-  "statusCode": "failed",
-  "lastAttemptDate": "2026-12-12",
-  "consecutiveHoldDays": 0,
+  "generatedAt": "2026-12-12T23:03:36Z",
+  "statusCode": "held",
+  "lastAttemptDate": "2026-12-13",
+  "consecutiveHoldDays": 1,
   "briefing": [
     {
       "id": "20261210-us-cpi",
@@ -59,8 +59,8 @@
   ],
   "fred": {
     "DFF": {
-      "displayValue": "3.89%",
-      "observationDate": "2026-12-09"
+      "displayValue": "4.14%",
+      "observationDate": "2026-12-10"
     },
     "CPIAUCSL": {
       "displayValue": "-0.1%",
