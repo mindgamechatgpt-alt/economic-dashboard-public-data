@@ -1,7 +1,7 @@
 {
   "schemaVersion": "econ-public-data-0.2",
   "dataAsOf": "2026-12-14",
-  "generatedAt": "2026-12-15T00:58:30Z",
+  "generatedAt": "2026-12-15T22:56:03Z",
   "statusCode": "failed",
   "lastAttemptDate": "2026-12-15",
   "consecutiveHoldDays": 0,
@@ -81,7 +81,7 @@
   "fred": {
     "DFF": {
       "displayValue": "4.14%",
-      "observationDate": "2026-12-10"
+      "observationDate": "2026-12-11"
     },
     "CPIAUCSL": {
       "displayValue": "-0.1%",
