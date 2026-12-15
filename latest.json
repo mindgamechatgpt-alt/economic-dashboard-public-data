@@ -1,17 +1,17 @@
 {
   "schemaVersion": "econ-public-data-0.2",
-  "dataAsOf": "2026-12-14",
-  "generatedAt": "2026-12-15T22:56:03Z",
-  "statusCode": "failed",
-  "lastAttemptDate": "2026-12-15",
+  "dataAsOf": "2026-12-16",
+  "generatedAt": "2026-12-15T22:56:44Z",
+  "statusCode": "saved",
+  "lastAttemptDate": "2026-12-16",
   "consecutiveHoldDays": 0,
   "briefing": [
     {
-      "id": "20261210-us-cpi",
-      "title": "미국 11월 소비자물가 전월 대비 0.1% 하락",
-      "fact": "BLS: 전체 CPI 전월 대비 -0.1%(10월 +0.4%), 전년 동월 대비 +3.7%. 근원 CPI 전월 대비 +0.2%, 전년 동월 대비 +2.9%. 에너지 전월 대비 -4.6%, 휘발유 -8.6%, 식품 +0.5%. 전월비는 계절조정.",
-      "published": "2026-12-10",
-      "retrieved": "2026-12-11",
+      "id": "20261215-us-ppi-202611",
+      "title": "미국 11월 생산자물가 전월 대비 0.1% 하락",
+      "fact": "미 노동통계국 12월 15일 발표: 11월 최종수요 PPI 전월비 -0.1%(계절조정), 10월 +0.1%, 9월 +1.4%. 전년 동월비 +5.7%(비계절조정). 상품 -1.4%, 서비스 +0.5%(전월비).",
+      "published": "2026-12-15",
+      "retrieved": "2026-12-16",
       "occurred": "2026-11-30",
       "stage": "observed",
       "sourceStatus": "checked",
@@ -20,62 +20,12 @@
       "scopeConfirmed": false,
       "sources": [
         {
-          "title": "BLS 11월 CPI",
-          "url": "https://www.bls.gov/news.release/cpi.htm"
-        },
-        {
-          "title": "서울경제 시장 예상 보도",
-          "url": "https://en.sedaily.com/world/2026/12/10/us-november-consumer-prices-rise-37-percent-matching"
+          "title": "BLS 2026년 11월 PPI",
+          "url": "https://www.bls.gov/news.release/ppi.htm"
         }
       ],
       "inputs": {},
-      "interpretation": "단기 물가압력 일부 완화이나 추가 긴축 종료를 확정할 근거 부족. 모형 미실행."
-    },
-    {
-      "id": "20261210-kr-bank-loans",
-      "title": "11월 은행 가계대출 4.7조원, 기업대출 11.2조원 증가",
-      "fact": "한국은행 12월 10일 금융시장 동향 속보치: 은행 가계대출 월간 증가액 10월 5.0조원에서 11월 4.7조원, 기업대출 10.2조원에서 11.2조원.",
-      "published": "2026-12-10",
-      "retrieved": "2026-12-11",
-      "occurred": "2026-11-30",
-      "stage": "observed",
-      "sourceStatus": "checked",
-      "shock": null,
-      "direction": null,
-      "scopeConfirmed": false,
-      "sources": [
-        {
-          "title": "한국은행 11월 금융시장 동향",
-          "url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?depth=201265&menuNo=201265&nttId=11067639&programType=newsData&relate=Y"
-        },
-        {
-          "title": "KDI 경제정책자료",
-          "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=291113&pg=&pp=&topic=O"
-        }
-      ],
-      "inputs": {},
-      "interpretation": "부채 증가 지속은 금융비용 민감도를 높일 수 있으나 대출 증가가 실제 투자 또는 신용공급 완화를 입증하지 않음. 모형 미실행."
-    },
-    {
-      "id": "20261211-kr-exports-20261201-10",
-      "title": "12월 1~10일 한국 수출 전년 동기 대비 83.4% 증가",
-      "fact": "관세청 2026년 12월 1~10일 통관 기준 잠정치. 수출 376.68억 달러(+83.4%), 수입 265.39억 달러(+28.7%), 무역수지 111.29억 달러 흑자. 증감률은 전년 동기 대비.",
-      "published": "2026-12-11",
-      "retrieved": "2026-12-14",
-      "occurred": "2026-12-10",
-      "stage": "observed",
-      "sourceStatus": "checked",
-      "shock": null,
-      "direction": null,
-      "scopeConfirmed": false,
-      "sources": [
-        {
-          "title": "관세청 2026년 12월 1일~10일 수출입 현황 [잠정치]",
-          "url": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10186263"
-        }
-      ],
-      "inputs": {},
-      "interpretation": "첫 열흘간 수출 증가율이 수입 증가율을 웃돌았다. 12월 전체 증가율은 이 잠정치로 판단할 수 없다. 모형 미실행."
+      "interpretation": "상품 가격 하락에도 서비스 가격 상승과 높은 연간 상승률이 남아 추가 긴축 위험 완화를 단정할 수 없다. 모형 미실행."
     }
   ],
   "fred": {
