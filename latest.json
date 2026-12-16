@@ -1,18 +1,18 @@
 {
   "schemaVersion": "econ-public-data-0.2",
   "dataAsOf": "2026-12-16",
-  "generatedAt": "2026-12-15T22:56:44Z",
+  "generatedAt": "2026-12-16T23:05:35Z",
   "statusCode": "saved",
   "lastAttemptDate": "2026-12-16",
   "consecutiveHoldDays": 0,
   "briefing": [
     {
-      "id": "20261215-us-ppi-202611",
-      "title": "미국 11월 생산자물가 전월 대비 0.1% 하락",
-      "fact": "미 노동통계국 12월 15일 발표: 11월 최종수요 PPI 전월비 -0.1%(계절조정), 10월 +0.1%, 9월 +1.4%. 전년 동월비 +5.7%(비계절조정). 상품 -1.4%, 서비스 +0.5%(전월비).",
+      "id": "20261215-kr-money-202610",
+      "title": "한국 10월 통화 및 유동성",
+      "fact": "M2 평잔 전월비 +0.1%(계절조정), 전년동월비 +5.7%(원계열). M1 평잔 전월비 -0.3%, 전년동월비 +1.5%.",
       "published": "2026-12-15",
-      "retrieved": "2026-12-16",
-      "occurred": "2026-11-30",
+      "retrieved": "2026-12-17",
+      "occurred": "2026-10-31",
       "stage": "observed",
       "sourceStatus": "checked",
       "shock": null,
@@ -20,18 +20,39 @@
       "scopeConfirmed": false,
       "sources": [
         {
-          "title": "BLS 2026년 11월 PPI",
-          "url": "https://www.bls.gov/news.release/ppi.htm"
+          "title": "한국은행 한국 10월 통화 및 유동성",
+          "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=200690&nttId=11067751"
         }
       ],
       "inputs": {},
-      "interpretation": "상품 가격 하락에도 서비스 가격 상승과 높은 연간 상승률이 남아 추가 긴축 위험 완화를 단정할 수 없다. 모형 미실행."
+      "interpretation": "전월 광의통화 증가폭은 작으며 신규대출 DSR 상한 변경을 뜻하지 않는다. 모형 미실행."
+    },
+    {
+      "id": "20261216-kr-corporate-2026q3",
+      "title": "한국 3분기 기업경영분석",
+      "fact": "외감기업 매출액증가율 2분기 26.7%에서 3분기 30.5%, 영업이익률 전년 3분기 6.1%에서 18.2%, 부채비율 2분기 84.5%에서 80.5%. 총자산증가율 전년 3분기 2.6%에서 1.5%.",
+      "published": "2026-12-16",
+      "retrieved": "2026-12-17",
+      "occurred": "2026-09-30",
+      "stage": "observed",
+      "sourceStatus": "checked",
+      "shock": null,
+      "direction": null,
+      "scopeConfirmed": false,
+      "sources": [
+        {
+          "title": "한국은행 한국 3분기 기업경영분석",
+          "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=200690&nttId=11067855"
+        }
+      ],
+      "inputs": {},
+      "interpretation": "외감기업 수익성 개선은 성장 지지 요인이나 가계소득 확산은 미확인. 모형 미실행."
     }
   ],
   "fred": {
     "DFF": {
       "displayValue": "4.14%",
-      "observationDate": "2026-12-11"
+      "observationDate": "2026-12-14"
     },
     "CPIAUCSL": {
       "displayValue": "-0.1%",
