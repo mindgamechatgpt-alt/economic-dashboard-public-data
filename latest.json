@@ -1,18 +1,18 @@
 {
   "schemaVersion": "econ-public-data-0.2",
   "dataAsOf": "2026-12-17",
-  "generatedAt": "2026-12-16T23:06:22Z",
+  "generatedAt": "2026-12-17T23:03:31Z",
   "statusCode": "saved",
   "lastAttemptDate": "2026-12-17",
   "consecutiveHoldDays": 0,
   "briefing": [
     {
-      "id": "20261215-kr-money-202610",
-      "title": "한국 10월 통화 및 유동성",
-      "fact": "M2 평잔 전월비 +0.1%(계절조정), 전년동월비 +5.7%(원계열). M1 평잔 전월비 -0.3%, 전년동월비 +1.5%.",
+      "id": "20261215-kr-trade-prices-202611",
+      "title": "한국 11월 수출입물가 및 무역지수(잠정)",
+      "fact": "원화 기준 수출물가 전월비 -1.5%, 전년비 +30.7%; 수입물가 -4.1%, +6.8%. 수출물량 전년비 +45.0%, 수입물량 +19.7%, 순상품교역조건 +18.1%.",
       "published": "2026-12-15",
-      "retrieved": "2026-12-17",
-      "occurred": "2026-10-31",
+      "retrieved": "2026-12-18",
+      "occurred": "2026-11-30",
       "stage": "observed",
       "sourceStatus": "checked",
       "shock": null,
@@ -20,20 +20,20 @@
       "scopeConfirmed": false,
       "sources": [
         {
-          "title": "한국은행 한국 10월 통화 및 유동성",
-          "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=200690&nttId=11067751"
+          "title": "한국은행 공식 보도자료",
+          "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=200690&nttId=11067771"
         }
       ],
       "inputs": {},
-      "interpretation": "전월 광의통화 증가폭은 작으며 신규대출 DSR 상한 변경을 뜻하지 않는다. 모형 미실행."
+      "interpretation": "전일 보류 복구. 수출 실물 증가와 수입비용 완화는 성장 지지. 유가 하락 원인 및 모형 코드 미확인, 모형 미실행."
     },
     {
-      "id": "20261216-kr-corporate-2026q3",
-      "title": "한국 3분기 기업경영분석",
-      "fact": "외감기업 매출액증가율 2분기 26.7%에서 3분기 30.5%, 영업이익률 전년 3분기 6.1%에서 18.2%, 부채비율 2분기 84.5%에서 80.5%. 총자산증가율 전년 3분기 2.6%에서 1.5%.",
-      "published": "2026-12-16",
-      "retrieved": "2026-12-17",
-      "occurred": "2026-09-30",
+      "id": "20261217-us-trade-prices-202611",
+      "title": "미국 11월 수출입물가",
+      "fact": "수입물가 전월비 +0.8%, 전년비 +9.7%; 비연료 수입물가 전월비 +0.9%, 전년비 +6.8%. 수출물가 전월비 -0.7%.",
+      "published": "2026-12-17",
+      "retrieved": "2026-12-18",
+      "occurred": "2026-11-30",
       "stage": "observed",
       "sourceStatus": "checked",
       "shock": null,
@@ -41,18 +41,39 @@
       "scopeConfirmed": false,
       "sources": [
         {
-          "title": "한국은행 한국 3분기 기업경영분석",
-          "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=200690&nttId=11067855"
+          "title": "BLS 공식 발표",
+          "url": "https://www.bls.gov/news.release/ximpim.nr0.htm"
         }
       ],
       "inputs": {},
-      "interpretation": "외감기업 수익성 개선은 성장 지지 요인이나 가계소득 확산은 미확인. 모형 미실행."
+      "interpretation": "비연료 가격압력 지속으로 긴축 위험 강화. 정책금리 실제 변경 사건은 아님. 모형 미실행."
+    },
+    {
+      "id": "20261217-ea-ecb-rate-decision",
+      "title": "ECB 12월 정책금리 인상 결정",
+      "fact": "ECB 12월 17일 25bp 인상 결정. 12월 23일부터 예금금리 2.75%, 주요 재융자 2.90%, 한계대출 3.15% 적용 예정.",
+      "published": "2026-12-17",
+      "retrieved": "2026-12-18",
+      "occurred": "2026-12-17",
+      "stage": "announced",
+      "sourceStatus": "checked",
+      "shock": null,
+      "direction": null,
+      "scopeConfirmed": false,
+      "sources": [
+        {
+          "title": "ECB 공식 결정문",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+        }
+      ],
+      "inputs": {},
+      "interpretation": "유럽 금융여건 긴축 위험 강화. 한국 또는 미국 금리 충격에 해당하지 않음. 모형 미실행."
     }
   ],
   "fred": {
     "DFF": {
       "displayValue": "4.14%",
-      "observationDate": "2026-12-14"
+      "observationDate": "2026-12-15"
     },
     "CPIAUCSL": {
       "displayValue": "-0.1%",
