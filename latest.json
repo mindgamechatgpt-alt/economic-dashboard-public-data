@@ -1,18 +1,18 @@
 {
   "schemaVersion": "econ-public-data-0.2",
-  "dataAsOf": "2026-12-18",
-  "generatedAt": "2026-12-21T23:01:11Z",
-  "statusCode": "failed",
-  "lastAttemptDate": "2026-12-21",
+  "dataAsOf": "2026-12-22",
+  "generatedAt": "2026-12-21T23:02:06Z",
+  "statusCode": "saved",
+  "lastAttemptDate": "2026-12-22",
   "consecutiveHoldDays": 0,
   "briefing": [
     {
-      "id": "20261215-kr-trade-prices-202611",
-      "title": "한국 11월 수출입물가 및 무역지수(잠정)",
-      "fact": "원화 기준 수출물가 전월비 -1.5%, 전년비 +30.7%; 수입물가 -4.1%, +6.8%. 수출물량 전년비 +45.0%, 수입물량 +19.7%, 순상품교역조건 +18.1%.",
-      "published": "2026-12-15",
-      "retrieved": "2026-12-18",
-      "occurred": "2026-11-30",
+      "id": "20261221-kr-customs-trade-20261201-20",
+      "title": "한국 12월 1~20일 수출입 잠정치",
+      "fact": "통관 기준 수출 788.58억 달러(전년동기비 +83.5%), 수입 500.98억 달러(+27.8%), 흑자 287.60억 달러. 일평균 수출 +95.4%, 반도체 수출 약 393억 달러. 잠정치.",
+      "published": "2026-12-21",
+      "retrieved": "2026-12-22",
+      "occurred": "2026-12-20",
       "stage": "observed",
       "sourceStatus": "checked",
       "shock": null,
@@ -20,41 +20,20 @@
       "scopeConfirmed": false,
       "sources": [
         {
-          "title": "한국은행 공식 보도자료",
-          "url": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?menuNo=200690&nttId=11067771"
+          "title": "관세청 공식 보도자료",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794646"
         }
       ],
       "inputs": {},
-      "interpretation": "전일 보류 복구. 수출 실물 증가와 수입비용 완화는 성장 지지. 유가 하락 원인 및 모형 코드 미확인, 모형 미실행."
+      "interpretation": "수출 성장 지지, 반도체 집중 위험. 수출액은 국내 설비 취득과 다르므로 semi 입력 불가. 모형 미실행."
     },
     {
-      "id": "20261217-us-trade-prices-202611",
-      "title": "미국 11월 수출입물가",
-      "fact": "수입물가 전월비 +0.8%, 전년비 +9.7%; 비연료 수입물가 전월비 +0.9%, 전년비 +6.8%. 수출물가 전월비 -0.7%.",
-      "published": "2026-12-17",
-      "retrieved": "2026-12-18",
-      "occurred": "2026-11-30",
-      "stage": "observed",
-      "sourceStatus": "checked",
-      "shock": null,
-      "direction": null,
-      "scopeConfirmed": false,
-      "sources": [
-        {
-          "title": "BLS 공식 발표",
-          "url": "https://www.bls.gov/news.release/ximpim.nr0.htm"
-        }
-      ],
-      "inputs": {},
-      "interpretation": "비연료 가격압력 지속으로 긴축 위험 강화. 정책금리 실제 변경 사건은 아님. 모형 미실행."
-    },
-    {
-      "id": "20261217-ea-ecb-rate-decision",
-      "title": "ECB 12월 정책금리 인상 결정",
-      "fact": "ECB 12월 17일 25bp 인상 결정. 12월 23일부터 예금금리 2.75%, 주요 재융자 2.90%, 한계대출 3.15% 적용 예정.",
-      "published": "2026-12-17",
-      "retrieved": "2026-12-18",
-      "occurred": "2026-12-17",
+      "id": "20261218-jp-boj-rate-decision",
+      "title": "일본은행 12월 정책금리 결정",
+      "fact": "12월 18일 일본은행은 7대2로 무담보 익일물 콜금리 목표 약 1.5%를 결정. 12월 21일부터 적용한다고 공식 발표.",
+      "published": "2026-12-18",
+      "retrieved": "2026-12-22",
+      "occurred": "2026-12-18",
       "stage": "announced",
       "sourceStatus": "checked",
       "shock": null,
@@ -62,12 +41,12 @@
       "scopeConfirmed": false,
       "sources": [
         {
-          "title": "ECB 공식 결정문",
-          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+          "title": "일본은행 공식 결정문",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
         }
       ],
       "inputs": {},
-      "interpretation": "유럽 금융여건 긴축 위험 강화. 한국 또는 미국 금리 충격에 해당하지 않음. 모형 미실행."
+      "interpretation": "일본 금융완화 축소는 엔화 및 국제 자금 흐름 변동 위험. 한국·미국 금리 충격 아님. 실제 시행 관측 및 모형 실행 미수행."
     }
   ],
   "fred": {
