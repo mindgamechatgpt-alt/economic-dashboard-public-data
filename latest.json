@@ -1,18 +1,18 @@
 {
   "schemaVersion": "econ-public-data-0.2",
-  "dataAsOf": "2026-12-22",
-  "generatedAt": "2026-12-23T22:59:00Z",
-  "statusCode": "failed",
-  "lastAttemptDate": "2026-12-23",
+  "dataAsOf": "2026-12-24",
+  "generatedAt": "2026-12-23T22:59:46Z",
+  "statusCode": "saved",
+  "lastAttemptDate": "2026-12-24",
   "consecutiveHoldDays": 0,
   "briefing": [
     {
-      "id": "20261221-kr-customs-trade-20261201-20",
-      "title": "한국 12월 1~20일 수출입 잠정치",
-      "fact": "통관 기준 수출 788.58억 달러(전년동기비 +83.5%), 수입 500.98억 달러(+27.8%), 흑자 287.60억 달러. 일평균 수출 +95.4%, 반도체 수출 약 393억 달러. 잠정치.",
-      "published": "2026-12-21",
-      "retrieved": "2026-12-22",
-      "occurred": "2026-12-20",
+      "id": "20261211-kr-bok-international-finance-202611",
+      "title": "한국은행 11월 이후 국제금융·외환시장 동향",
+      "fact": "미국 국채금리 소폭 상승, 달러 강세, 원/달러 환율 하락, 외국인 국내 증권투자자금 순유출 지속. 12월 11일 발표.",
+      "published": "2026-12-11",
+      "retrieved": "2026-12-24",
+      "occurred": null,
       "stage": "observed",
       "sourceStatus": "checked",
       "shock": null,
@@ -20,33 +20,75 @@
       "scopeConfirmed": false,
       "sources": [
         {
-          "title": "관세청 공식 보도자료",
-          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794646"
+          "title": "발표기관 공식 원문",
+          "url": "https://www.bok.or.kr/static/jslibrary/pdfjs/viewer.html?file=%2FfileSrc%2Fportal%2F1907d8ee5c5d4cff9d77d4b94aee681f%2F2%2F83e95ae4ea4545979050477111190ca3.pdf"
         }
       ],
       "inputs": {},
-      "interpretation": "수출 성장 지지, 반도체 집중 위험. 수출액은 국내 설비 취득과 다르므로 semi 입력 불가. 모형 미실행."
+      "interpretation": "복구 대상. 과거 관측으로 현재 환율 방향과 구별. 모형 코드 미확인·미실행."
     },
     {
-      "id": "20261218-jp-boj-rate-decision",
-      "title": "일본은행 12월 정책금리 결정",
-      "fact": "12월 18일 일본은행은 7대2로 무담보 익일물 콜금리 목표 약 1.5%를 결정. 12월 21일부터 적용한다고 공식 발표.",
-      "published": "2026-12-18",
-      "retrieved": "2026-12-22",
-      "occurred": "2026-12-18",
-      "stage": "announced",
+      "id": "20261222-us-conference-board-confidence-202612",
+      "title": "미국 12월 소비자신뢰지수",
+      "fact": "12월 22일 발표: 92.2(1985=100), 11월 수정치 102.4 대비 10.2포인트 하락. 기대지수 73.8.",
+      "published": "2026-12-22",
+      "retrieved": "2026-12-24",
+      "occurred": null,
+      "stage": "observed",
       "sourceStatus": "checked",
       "shock": null,
       "direction": null,
       "scopeConfirmed": false,
       "sources": [
         {
-          "title": "일본은행 공식 결정문",
-          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+          "title": "발표기관 공식 원문",
+          "url": "https://www.conference-board.org/topics/consumer-confidence/?nl=paul-krugman&te=1"
         }
       ],
       "inputs": {},
-      "interpretation": "일본 금융완화 축소는 엔화 및 국제 자금 흐름 변동 위험. 한국·미국 금리 충격 아님. 실제 시행 관측 및 모형 실행 미수행."
+      "interpretation": "직전 보고 미저장 복구. 소비 둔화 위험 신호이나 실제 소비 감소와 구별. 모형 미실행."
+    },
+    {
+      "id": "20261223-us-bea-pce-202611",
+      "title": "미국 11월 개인소득·소비 및 PCE 물가",
+      "fact": "PCE 물가 전월비 0.1%, 전년비 3.8%; 근원 전월비 0.2%, 전년비 3.4%. 실질 소비 전월비 0.3%, 명목 개인소득 0.3%, 저축률 4.2%. 7~10월 추정치 개정.",
+      "published": "2026-12-23",
+      "retrieved": "2026-12-24",
+      "occurred": "2026-11-30",
+      "stage": "observed",
+      "sourceStatus": "checked",
+      "shock": null,
+      "direction": null,
+      "scopeConfirmed": false,
+      "sources": [
+        {
+          "title": "발표기관 공식 원문",
+          "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026"
+        }
+      ],
+      "inputs": {},
+      "interpretation": "물가 압력 지속과 소비 회복. 미국 정책금리 실제 인상 아님. 모형 미실행."
+    },
+    {
+      "id": "20261223-us-bea-gdp-2026q3-third",
+      "title": "미국 3분기 GDP 3차 추정",
+      "fact": "실질 GDP 전기비 연율 4.3%, 2차 추정과 동일, 2분기 2.2%. 민간 국내 최종수요 5.5%(종전 5.8%).",
+      "published": "2026-12-23",
+      "retrieved": "2026-12-24",
+      "occurred": "2026-09-30",
+      "stage": "observed",
+      "sourceStatus": "checked",
+      "shock": null,
+      "direction": null,
+      "scopeConfirmed": false,
+      "sources": [
+        {
+          "title": "발표기관 공식 원문",
+          "url": "https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf"
+        }
+      ],
+      "inputs": {},
+      "interpretation": "성장 견조하나 내수 일부 하향 수정. 모형 미실행."
     }
   ],
   "fred": {
