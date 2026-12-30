@@ -1,9 +1,9 @@
 {
   "schemaVersion": "econ-public-data-0.2",
   "dataAsOf": "2026-12-27",
-  "generatedAt": "2026-12-29T03:44:57Z",
+  "generatedAt": "2026-12-30T03:50:26Z",
   "statusCode": "failed",
-  "lastAttemptDate": "2026-12-29",
+  "lastAttemptDate": "2026-12-30",
   "consecutiveHoldDays": 0,
   "briefing": [
     {
